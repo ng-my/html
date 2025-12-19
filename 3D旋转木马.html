@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>3D旋转木马</title>
+  <style>
+	#con {width:200px;height:100px;position:absolute;
+		left:50%;top:50%;transform:translate(-50%,-50%);perspective:600px;/*视角 数值越大 离得越远*/}
+	#box {width:100%;height:100%;position:absolute;transform-style:preserve-3d;animation:dh 10s infinite;}
+	#box div{width:100%;height:100%;border:1px solid red;position:absolute;
+		font:bold 80px/100px "微软雅黑";text-align:center;}
+	#box img{width:100%;height:100%;}
+	#box div:nth-child(1){transform:rotateY(0deg) translateZ(208px);}
+	#box div:nth-child(2){transform:rotateY(40deg) translateZ(288px);}
+	#box div:nth-child(3){transform:rotateY(80deg) translateZ(308px);}
+	#box div:nth-child(4){transform:rotateY(120deg) translateZ(288px);}
+	#box div:nth-child(5){transform:rotateY(160deg) translateZ(288px);}
+	#box div:nth-child(6){transform:rotateY(200deg) translateZ(288px);}
+	#box div:nth-child(7){transform:rotateY(240deg) translateZ(288px);}
+	#box div:nth-child(8){transform:rotateY(280deg) translateZ(288px);}
+	#box div:nth-child(9){transform:rotateY(320deg) translateZ(288px);}
+
+	@keyframes dh{
+		from{transform:rotateY(0deg);}
+		to{transform:rotateY(-360deg);}
+	}
+  </style>
+ </head>
+ <body>
+	<div id="con">
+		<div id="box">
+			<div><img src="pic/20161126.jpg"></div>
+			<div><img src="pic/20170509.jpg"></div>
+			<div><img src="pic/20170511.jpg"></div>
+			<div><img src="pic/20170723.jpg"></div>
+			<div><img src="pic/20170726.jpg"></div>
+			<div><img src="pic/20170727.jpg"></div>
+			<div><img src="pic/a1.jpg"></div>
+			<div><img src="pic/a2.jpg"></div>
+			<div><img src="pic/a3.jpg"></div>
+		</div>
+	</div>
+ </body>
+</html>
